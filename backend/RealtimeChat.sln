@@ -1,0 +1,27 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{B0BB35F2-3062-4C63-928F-16B132C4ABC7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RealtimeChat.Api", "src\RealtimeChat.Api\RealtimeChat.Api.csproj", "{FFEF5C07-8F3B-4FB7-B9D6-C58C961A8FAE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FFEF5C07-8F3B-4FB7-B9D6-C58C961A8FAE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FFEF5C07-8F3B-4FB7-B9D6-C58C961A8FAE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FFEF5C07-8F3B-4FB7-B9D6-C58C961A8FAE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FFEF5C07-8F3B-4FB7-B9D6-C58C961A8FAE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{FFEF5C07-8F3B-4FB7-B9D6-C58C961A8FAE} = {B0BB35F2-3062-4C63-928F-16B132C4ABC7}
+	EndGlobalSection
+EndGlobal
